@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Nuxt generated files
+.nuxt/
+.nitro/
+.output/
+.cache/
+.data/
+.tmp/
+dist/
+
+# Environment variables
+!.env.example
+
+# Logs
+*.log*
+
+# Private runtime data
+server/data/users.json
+server/data/sessions.json
+server/data/bookings.json
+server/data/reviews.json
+
+# Local configuration
+config.bat
+
+# Operating system files
+.DS_Store
+Thumbs.db
